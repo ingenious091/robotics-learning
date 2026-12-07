@@ -1,0 +1,6 @@
+.ide/
+compile_commands.json
+build/
+install/
+log/
+session_logs/

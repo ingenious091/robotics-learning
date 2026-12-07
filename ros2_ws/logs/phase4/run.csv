@@ -1,0 +1,4 @@
+tag,scenario,run,status,time_s,recoveries,contacts,min_clearance_m,final_err_m,note
+run,s2_popup_box,1,SUCCEEDED,30.9,3,0,0.356,0.17,
+run,s4_walker_cross,1,SUCCEEDED,23.4,1,1,-0.016,0.23,
+run,s4_walker_cross,1,SUCCEEDED,25.2,4,2,-0.08,0.21,

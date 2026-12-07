@@ -1,0 +1,31 @@
+{
+  "clangd.path": "/usr/bin/clangd",
+  "clangd.arguments": [
+    "--background-index",
+    "--compile-commands-dir=${workspaceFolder}/ros2_ws"
+  ],
+  "editor.gotoLocation.multipleDefinitions": "goto",
+  "editor.gotoLocation.multipleDeclarations": "goto",
+  "python.analysis.extraPaths": [
+    "${workspaceFolder}/ros2_ws/.ros_stubs",
+    "${workspaceFolder}/ros2_ws/src/warehouse_patrol"
+  ],
+  "basedpyright.analysis.extraPaths": [
+    "${workspaceFolder}/ros2_ws/.ros_stubs",
+    "${workspaceFolder}/ros2_ws/src/warehouse_patrol"
+  ],
+  "cursorpyright.analysis.extraPaths": [
+    "${workspaceFolder}/ros2_ws/.ros_stubs",
+    "${workspaceFolder}/ros2_ws/src/warehouse_patrol"
+  ],
+  "python.autoComplete.extraPaths": [
+    "${workspaceFolder}/ros2_ws/.ros_stubs",
+    "${workspaceFolder}/ros2_ws/src/warehouse_patrol"
+  ],
+  "search.exclude": {
+    "**/.ros_stubs": true
+  },
+  "files.watcherExclude": {
+    "**/.ros_stubs/**": true
+  }
+}

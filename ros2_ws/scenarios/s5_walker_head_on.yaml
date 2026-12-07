@@ -1,0 +1,11 @@
+# The walker paces straight along the lane y=-0.5, through the pillar gaps (gap ~0.75 m, robot
+# 0.44 m, walker 0.4 m: two cannot pass side by side). The arena is open, so a good run simply
+# takes another lane early (min_gap stays large); a bad run meets the walker in a gap. Both are
+# informative. Use --repeat 3 and compare min_gap and time between parameter sets.
+name: s5_walker_head_on
+description: Moving obstacle pacing along the robot's lane. Stretch scenario.
+start: {x: -2.0, y: -0.5, yaw: 0.0}
+goal:  {x: 1.6,  y: -0.5, yaw: 0.0}
+timeout: 120
+obstacles:
+  - {id: walker, shape: circle, r: 0.2, path: [[1.5, -0.5], [-1.5, -0.5]], speed: 0.15, mode: pingpong}

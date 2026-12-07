@@ -1,0 +1,8 @@
+CompileFlags:
+  Add:
+    - -std=c++17
+
+# ROS headers pull types through templates/macros; Include Cleaner often
+# marks direct includes as "unused" even though the compiler needs them.
+Diagnostics:
+  UnusedIncludes: None

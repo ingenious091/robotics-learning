@@ -1,0 +1,11 @@
+# Footprint exercise. The box leaves ~0.25 m on each side of the gap: wide enough for a 0.20 m
+# wide robot, not for the real 0.36 m one (the sim robot collides at radius 0.18 m).
+# Correct robot_radius 0.22  -> Nav2 refuses the gap and goes around (contacts 0).
+# Too small robot_radius 0.10 -> Nav2 tries the gap, the robot touches the box (contacts >= 1).
+name: s6_tight_gap
+description: Footprint-too-small experiment. Compare contacts with robot_radius 0.22 vs 0.10.
+start: {x: -2.0, y: -0.5, yaw: 0.0}
+goal:  {x: 1.6,  y: -0.5, yaw: 0.0}
+timeout: 90
+obstacles:
+  - {id: crate, shape: box, x: -1.05, y: -0.5, w: 0.4, h: 0.25}

@@ -1,0 +1,28 @@
+# ROS 2 colcon artifacts (rebuild in container)
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+
+# IDE
+.DS_Store
+.idea/
+*.swp
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# clangd index, scratch renders
+ros2_ws/.cache/
+tmp/
+
+# ROS python sources copied from container for IDE go-to-definition (see docs)
+ros2_ws/.ros_stubs/
+
+# Not part of the robot project; keep local only
+robotics_digest/
+Week1/
+pyrightconfig.json
+ros2_ws/frames_*.gv
+ros2_ws/frames_*.pdf

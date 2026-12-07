@@ -1,0 +1,21 @@
+tag,scenario,run,status,time_s,recoveries,contacts,min_clearance_m,final_err_m,note
+bt_tuning,s1_box_in_gap,1,SUCCEEDED,24.3,0,0,0.209,0.19,
+bt_tuning,s1_box_in_gap,1,SUCCEEDED,28.4,1,0,0.164,0.22,
+bt_tuning,s2_popup_box,1,SUCCEEDED,18.4,0,0,0.273,0.18,
+bt_tuning,s4_walker_cross,1,SUCCEEDED,22.8,1,1,0.034,0.22,
+bt_tuning,s1_box_in_gap,1,SUCCEEDED,27.1,0,0,0.211,0.2,changing no. of outer retries to 2
+bt_tuning,s2_popup_box,1,SUCCEEDED,30.3,1,0,0.29,0.22,changing no. of outer retries to 2
+bt_tuning,s3_wall_block,1,ABORTED,4.5,6,0,0.254,3.43,changing no. of outer retries to 2
+bt_tuning,s4_walker_cross,1,ABORTED,18.2,5,0,0.869,3.67,changing no. of outer retries to 2
+bt_tuning,s1_box_in_gap,1,SUCCEEDED,27.3,0,0,0.071,0.16,changing wait duration to 2 sec
+bt_tuning,s2_popup_box,1,SUCCEEDED,19.9,0,0,0.431,0.22,changing wait duration to 2 sec
+bt_tuning,s3_wall_block,1,ABORTED,18.7,13,0,0.149,3.56,changing wait duration to 2 sec
+bt_tuning,s4_walker_cross,1,ABORTED,21.2,12,0,0.704,3.47,changing wait duration to 2 sec
+bt_tuning,s1_box_in_gap,1,SUCCEEDED,23.9,1,0,0.212,0.2,backup before wait
+bt_tuning,s2_popup_box,1,SUCCEEDED,18.2,1,0,0.362,0.23,backup before wait
+bt_tuning,s4_walker_cross,1,SUCCEEDED,34.3,1,1,-0.147,0.27,backup before wait
+bt_tuning,s3_wall_block,1,ABORTED,22.7,13,0,0.39,3.89,backup before wait
+bt_tuning,s1_box_in_gap,1,SUCCEEDED,23.3,0,0,0.282,0.34,backup before wait
+bt_tuning,s2_popup_box,1,SUCCEEDED,25.3,0,0,0.275,0.19,backup before wait
+bt_tuning,s4_walker_cross,1,SUCCEEDED,31.9,0,0,0.36,0.19,backup before wait
+bt_tuning,s3_wall_block,1,ABORTED,0.0,0,0,0.306,3.49,backup before wait

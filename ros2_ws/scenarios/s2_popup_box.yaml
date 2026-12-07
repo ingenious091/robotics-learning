@@ -1,0 +1,10 @@
+# The box appears AFTER the robot has started driving (a person drops a pallet). The global plan
+# was made without it, so this exercises local costmap marking + replanning mid-route.
+name: s2_popup_box
+description: Box appears at (0.0, -0.5) four seconds after the goal is sent.
+start: {x: -2.0, y: -0.5, yaw: 0.0}
+goal:  {x: 1.6,  y: -0.5, yaw: 0.0}
+timeout: 90
+obstacles: []
+events:
+  - {at: 4.0, op: add, id: pallet, shape: box, x: 0.0, y: -0.5, w: 0.3, h: 0.4}

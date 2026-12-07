@@ -1,0 +1,7 @@
+# Control run: no runtime obstacles. Same goal as the others, so you can compare time/recoveries.
+name: s0_baseline
+description: Empty arena. Reference time for the east goal.
+start: {x: -2.0, y: -0.5, yaw: 0.0}
+goal:  {x: 1.6,  y: -0.5, yaw: 0.0}
+timeout: 90
+obstacles: []

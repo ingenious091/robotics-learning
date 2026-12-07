@@ -1,0 +1,9 @@
+tag,scenario,run,status,time_s,recoveries,contacts,min_clearance_m,final_err_m,note
+revision_20261128,s0_baseline,1,FALSE_SUCCESS,0.1,0,0,,3.6,
+revision_20261128,s2_popup_box,1,FALSE_SUCCESS,0.1,0,0,,3.6,
+revision_20261128,s0_baseline,1,FALSE_SUCCESS,0.1,0,0,,3.6,
+revision_20261128,s2_popup_box,1,FALSE_SUCCESS,0.1,0,0,,3.6,
+revision_20261128,s0_baseline,1,FALSE_SUCCESS,0.1,0,0,,3.6,
+revision_20261128,s2_popup_box,1,FALSE_SUCCESS,0.1,0,0,,3.6,
+revision_20261128,s0_baseline,1,SUCCEEDED,18.2,1,0,,0.21,
+revision_20261128,s2_popup_box,1,SUCCEEDED,29.5,1,0,0.934,0.22,

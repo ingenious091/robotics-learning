@@ -1,0 +1,91 @@
+{
+  "tag": "dwb_test",
+  "timestamp_utc": "2026-10-14T19:44:10Z",
+  "controller_plugin": "dwb_core::DWBLocalPlanner",
+  "planner_plugin": "nav2_smac_planner/SmacPlanner2D",
+  "reset_between_goals": true,
+  "home_pose": {
+    "x": -2.0,
+    "y": -0.5,
+    "yaw": 0.0
+  },
+  "goals": [
+    {
+      "name": "open_north",
+      "x": -2.0,
+      "y": 0.8,
+      "yaw": 0.0
+    },
+    {
+      "name": "center_pillar",
+      "x": -0.55,
+      "y": -0.55,
+      "yaw": 0.0
+    },
+    {
+      "name": "far_east",
+      "x": 0.0,
+      "y": -1.8,
+      "yaw": 0.0
+    }
+  ],
+  "runs": [
+    {
+      "goal_name": "open_north",
+      "goal_x": -2.0,
+      "goal_y": 0.8,
+      "goal_yaw": 0.0,
+      "status": "SUCCEEDED",
+      "wall_time_sec": 9.16,
+      "navigation_time_sec": 9.15,
+      "number_of_recoveries": 0,
+      "final_distance_remaining": 0.241,
+      "final_xy_error_m": 0.19,
+      "final_yaw_error_rad": 0.275,
+      "cmd_vel_samples": 93,
+      "max_linear_x": 0.26,
+      "mean_abs_linear_x": 0.136,
+      "max_abs_angular_z": 1.0,
+      "std_angular_z": 0.543,
+      "angular_zero_crossings": 1
+    },
+    {
+      "goal_name": "center_pillar",
+      "goal_x": -0.55,
+      "goal_y": -0.55,
+      "goal_yaw": 0.0,
+      "status": "SUCCEEDED",
+      "wall_time_sec": 4.76,
+      "navigation_time_sec": 4.75,
+      "number_of_recoveries": 0,
+      "final_distance_remaining": 0.25,
+      "final_xy_error_m": 0.267,
+      "final_yaw_error_rad": 0.035,
+      "cmd_vel_samples": 49,
+      "max_linear_x": 0.26,
+      "mean_abs_linear_x": 0.23,
+      "max_abs_angular_z": 0.263,
+      "std_angular_z": 0.088,
+      "angular_zero_crossings": 1
+    },
+    {
+      "goal_name": "far_east",
+      "goal_x": 0.0,
+      "goal_y": -1.8,
+      "goal_yaw": 0.0,
+      "status": "SUCCEEDED",
+      "wall_time_sec": 10.66,
+      "navigation_time_sec": 10.65,
+      "number_of_recoveries": 0,
+      "final_distance_remaining": 0.25,
+      "final_xy_error_m": 0.268,
+      "final_yaw_error_rad": 0.07,
+      "cmd_vel_samples": 108,
+      "max_linear_x": 0.26,
+      "mean_abs_linear_x": 0.222,
+      "max_abs_angular_z": 1.0,
+      "std_angular_z": 0.461,
+      "angular_zero_crossings": 3
+    }
+  ]
+}

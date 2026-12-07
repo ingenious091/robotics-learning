@@ -1,0 +1,4 @@
+goal_name,goal_x,goal_y,goal_yaw,status,wall_time_sec,navigation_time_sec,number_of_recoveries,final_distance_remaining,final_xy_error_m,final_yaw_error_rad,cmd_vel_samples,max_linear_x,mean_abs_linear_x,max_abs_angular_z,std_angular_z,angular_zero_crossings
+open_north,-2.0,0.8,0.0,SUCCEEDED,9.16,9.15,0,0.241,0.19,0.275,93,0.26,0.136,1.0,0.543,1
+center_pillar,-0.55,-0.55,0.0,SUCCEEDED,4.76,4.75,0,0.25,0.267,0.035,49,0.26,0.23,0.263,0.088,1
+far_east,0.0,-1.8,0.0,SUCCEEDED,10.66,10.65,0,0.25,0.268,0.07,108,0.26,0.222,1.0,0.461,3

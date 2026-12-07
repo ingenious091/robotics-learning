@@ -1,0 +1,22 @@
+# Named locations for the Phase 5 patrol node, in the `map` frame (same frame as tb3_world.yaml).
+# Shared by: warehouse_patrol (the node you write), tools/patrol_monitor.py (ground-truth checker),
+# and the Foxglove markers on /patrol/waypoints.
+#
+# Every point is at least 0.5 m from the nearest wall/pillar edge in maps/tb3_world.pgm, so it is
+# reachable with robot_radius 0.22 + inflation 0.55 and is not wedged into the cost gradient.
+# Arena pillars sit at x in {-1.07, 0.03, 1.12} and y in {-1.06, 0.04, 1.14}; the loop below goes
+# around them. `dock` is the sim spawn pose, so the first leg of a patrol is never a no-op.
+#
+# yaw is radians, 0 = facing +x (east), pi/2 = +y (north).
+frame_id: map
+
+# Order the patrol visits them. Names must exist under `waypoints`.
+patrol_order: [shelf_a, shelf_b, shelf_c, shelf_d, dock]
+
+waypoints:
+  dock:    {x: -2.0, y: -0.5, yaw: 0.0}      # spawn / charging spot (west)
+  shelf_a: {x: -0.5, y:  1.9, yaw: 1.5708}   # north aisle
+  shelf_b: {x:  1.8, y:  0.6, yaw: 0.0}      # east aisle, upper
+  shelf_c: {x:  1.6, y: -0.5, yaw: 0.0}      # east aisle, lower (the goal used by scenarios s0 to s5)
+  shelf_d: {x:  0.5, y: -1.9, yaw: -1.5708}  # south aisle
+

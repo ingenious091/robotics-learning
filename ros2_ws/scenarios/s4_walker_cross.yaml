@@ -1,0 +1,10 @@
+# A person-sized circle (r 0.2) walks across the robot's route (north-south at x=-0.55)
+# at 0.2 m/s and keeps pacing back and forth. Robot is 1.45 m from the crossing line, at ~0.26 m/s,
+# so they meet around t = 6 s.
+name: s4_walker_cross
+description: Moving obstacle crosses the route. Tests local replanning and controller reaction.
+start: {x: -2.0, y: -0.5, yaw: 0.0}
+goal:  {x: 1.6,  y: -0.5, yaw: 0.0}
+timeout: 90
+obstacles:
+  - {id: walker, shape: circle, r: 0.2, path: [[-0.55, -1.5], [-0.55, 1.5]], speed: 0.2, mode: pingpong}

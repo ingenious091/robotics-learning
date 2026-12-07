@@ -1,0 +1,23 @@
+monitoring ground truth (5 waypoints, radius 0.45 m); CSV: /root/ros2_ws/logs/phase5/p54_launch_recovery_20261208.csv  (Ctrl-C to stop)
+[t=   21.6s] ARRIVED shelf_a  err=0.15 m  visit #1  contacts=0
+[t=   41.6s] ARRIVED shelf_b  err=0.32 m  visit #1  (leg 20.0 s)  contacts=0
+[t=   56.1s] ARRIVED shelf_c  err=0.18 m  visit #1  (leg 14.5 s)  contacts=0
+[t=   71.6s] ARRIVED shelf_d  err=0.15 m  visit #1  (leg 15.5 s)  contacts=0
+[t=   89.1s] ARRIVED dock     err=0.16 m  visit #1  (leg 17.5 s)  contacts=0
+[t=  108.6s] ARRIVED shelf_a  err=0.15 m  visit #2  (leg 19.5 s)  contacts=0
+[t=  125.6s] ARRIVED shelf_b  err=0.29 m  visit #2  (leg 17.0 s)  contacts=0
+[t=  137.1s] ARRIVED shelf_c  err=0.27 m  visit #2  (leg 11.5 s)  contacts=0
+[t=  154.1s] ARRIVED shelf_d  err=0.16 m  visit #2  (leg 17.0 s)  contacts=0
+[t=  172.1s] ARRIVED dock     err=0.17 m  visit #2  (leg 18.0 s)  contacts=0
+
+=== patrol summary ===
+waypoint   visits
+dock            2
+shelf_a         2
+shelf_b         2
+shelf_c         2
+shelf_d         2
+sequence: shelf_a -> shelf_b -> shelf_c -> shelf_d -> dock -> shelf_a -> shelf_b -> shelf_c -> shelf_d -> dock
+legs: n=9 mean=16.7 s max=20.0 s
+ground truth: contacts=0 min_clearance_m=None (about runtime obstacles only)
+RESULT: OK, every patrol_order waypoint visited

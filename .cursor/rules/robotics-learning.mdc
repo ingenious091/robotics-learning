@@ -1,0 +1,16 @@
+---
+description: Robotics-learning repo — warehouse AMR path, Docker/Rancher setup, phase plans
+alwaysApply: true
+---
+
+# Robotics-learning workspace
+
+When helping with this repo:
+
+1. Read **`docs/context/PROJECT.md`** for goals, phase status, and anchor project (warehouse AMR / Nav2).
+2. Read **`docs/context/environment-work-laptop.md`** for Docker, `ros2_gui` / noVNC, Rancher Desktop, bind mounts, and work-laptop migration (do not assume a Ubuntu VM).
+3. Detailed phase checklists live in **`docs/canvases/`** (especially `phase0-*`, `phase1-*`, `phase2-*`, `warehouse-amr-execution-plan`).
+4. ROS 2 code and maps: **`ros2_ws/`** — mount into containers; **`ros2_ws/maps/`** is precious when switching machines.
+5. Job market data: **`Job openings/`** — not required for sim phases.
+
+Prefer updating **`docs/context/PROJECT.md`** phase status when the user completes a phase. New machine = new container + apt packages + smoke test; copying the repo folder does not copy Docker state.

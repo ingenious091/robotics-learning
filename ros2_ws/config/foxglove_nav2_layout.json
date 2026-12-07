@@ -1,0 +1,79 @@
+{
+  "configById": {
+    "3D!nav2": {
+      "followTf": "base_link",
+      "layers": {
+        "grid": {
+          "layerId": "foxglove.Grid",
+          "visible": true,
+          "frameId": "map",
+          "size": 10,
+          "divisions": 10,
+          "lineWidth": 1,
+          "color": "#248eff",
+          "position": [0, 0, 0],
+          "rotation": [0, 0, 0],
+          "order": 1
+        }
+      },
+      "cameraState": {
+        "perspective": false,
+        "distance": 9,
+        "phi": 0,
+        "thetaOffset": 0,
+        "targetOffset": [0, 0, 0],
+        "target": [0, 0, 0],
+        "targetOrientation": [0, 0, 0, 1],
+        "fovy": 45,
+        "near": 0.5,
+        "far": 5000
+      },
+      "followMode": "follow-none",
+      "scene": { "enableStats": false, "backgroundColor": "#303030" },
+      "transforms": { "frame:map": { "visible": true }, "frame:odom": { "visible": true }, "frame:base_link": { "visible": true } },
+      "topics": {
+        "/map": { "visible": true },
+        "/scan": { "visible": true, "pointSize": 4, "colorMode": "flat", "flatColor": "#ff2d2d" },
+        "/plan": { "visible": true, "gradient": ["#00ff00", "#00ff00"], "lineWidth": 0.05 },
+        "/global_costmap/costmap": { "visible": true },
+        "/local_costmap/costmap": { "visible": true },
+        "/particle_cloud": { "visible": false }
+      },
+      "publish": {
+        "type": "pose",
+        "poseTopic": "/goal_pose",
+        "pointTopic": "/clicked_point",
+        "poseEstimateTopic": "/initialpose",
+        "poseEstimateXDeviation": 0.5,
+        "poseEstimateYDeviation": 0.5,
+        "poseEstimateThetaDeviation": 0.26
+      },
+      "imageMode": {}
+    },
+    "Teleop!nav2": {
+      "topic": "/cmd_vel",
+      "publishRate": 10,
+      "upButton": { "field": "linear-x", "value": 0.2 },
+      "downButton": { "field": "linear-x", "value": -0.2 },
+      "leftButton": { "field": "angular-z", "value": 0.5 },
+      "rightButton": { "field": "angular-z", "value": -0.5 }
+    },
+    "RosOut!nav2": {
+      "searchTerms": [],
+      "minLogLevel": 3
+    }
+  },
+  "globalVariables": {},
+  "userNodes": {},
+  "playbackConfig": { "speed": 1 },
+  "layout": {
+    "first": "3D!nav2",
+    "second": {
+      "first": "Teleop!nav2",
+      "second": "RosOut!nav2",
+      "direction": "column"
+    },
+    "direction": "row",
+    "splitPercentage": 68
+  }
+}

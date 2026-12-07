@@ -1,0 +1,11 @@
+tag,t_s,event,waypoint,err_m,leg_s,contacts,min_clearance_m
+p54_launch_recovery_20261208,21.6,arrive,shelf_a,0.15,,0,
+p54_launch_recovery_20261208,41.6,arrive,shelf_b,0.32,20.0,0,
+p54_launch_recovery_20261208,56.1,arrive,shelf_c,0.18,14.5,0,
+p54_launch_recovery_20261208,71.6,arrive,shelf_d,0.15,15.5,0,
+p54_launch_recovery_20261208,89.1,arrive,dock,0.16,17.5,0,
+p54_launch_recovery_20261208,108.6,arrive,shelf_a,0.15,19.5,0,
+p54_launch_recovery_20261208,125.6,arrive,shelf_b,0.29,17.0,0,
+p54_launch_recovery_20261208,137.1,arrive,shelf_c,0.27,11.5,0,
+p54_launch_recovery_20261208,154.1,arrive,shelf_d,0.16,17.0,0,
+p54_launch_recovery_20261208,172.1,arrive,dock,0.17,18.0,0,

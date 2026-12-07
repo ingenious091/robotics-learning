@@ -1,0 +1,11 @@
+tag,t_s,event,waypoint,err_m,leg_s,contacts,min_clearance_m
+p52_blocked_20261207,26.3,arrive,shelf_a,0.22,,0,2.738
+p52_blocked_20261207,43.8,arrive,shelf_b,0.27,17.5,0,0.889
+p52_blocked_20261207,142.8,arrive,shelf_c,0.35,99.0,0,0.421
+p52_blocked_20261207,153.8,arrive,shelf_d,0.22,11.0,0,0.421
+p52_blocked_20261207,172.3,arrive,dock,0.17,18.5,0,0.421
+p52_blocked_20261207,191.8,arrive,shelf_a,0.2,19.5,0,0.421
+p52_blocked_20261207,209.3,arrive,shelf_b,0.26,17.5,0,0.421
+p52_blocked_20261207,221.3,arrive,shelf_c,0.26,12.0,0,0.421
+p52_blocked_20261207,238.8,arrive,shelf_d,0.21,17.5,0,0.421
+p52_blocked_20261207,257.3,arrive,dock,0.2,18.5,0,0.421

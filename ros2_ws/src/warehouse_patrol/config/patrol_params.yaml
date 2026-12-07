@@ -1,0 +1,10 @@
+patrol_node:
+  ros__parameters:
+    use_sim_time: false
+    waypoints_file: /root/ros2_ws/config/warehouse_waypoints.yaml
+
+    goal_timeout_sec: 45.0
+    max_attempts: 2
+    dispatch_interval_sec: 2.0
+    max_consecutive_skips: 3
+    max_loops: 2

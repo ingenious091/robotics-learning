@@ -1,0 +1,10 @@
+# Static, unmapped box wedged in the gap between two pillars on the straight line to the goal.
+# Pillar gap is ~0.75 m, the box is 0.4 m, so each side leaves ~0.17 m: nothing can pass.
+# Expected: global replan through another gap. Nav2 sees the box from the first scan.
+name: s1_box_in_gap
+description: Unmapped box blocks the direct gap (-1.05, -0.5). Robot should plan around it.
+start: {x: -2.0, y: -0.5, yaw: 0.0}
+goal:  {x: 1.6,  y: -0.5, yaw: 0.0}
+timeout: 90
+obstacles:
+  - {id: crate, shape: box, x: -1.05, y: -0.5, w: 0.4, h: 0.4}

@@ -1,0 +1,10 @@
+# Full block: a wall across the whole arena between the robot and the goal. No path exists.
+# Expected: planner fails, BT recoveries (clear costmaps, spin, wait, backup), then goal ABORTED.
+# The wall is taller than the arena on purpose so no path through unknown space exists.
+name: s3_wall_block
+description: Wall at x=-1.3 spanning the arena. Goal is unreachable. Watch recoveries, then abort.
+start: {x: -2.0, y: -0.5, yaw: 0.0}
+goal:  {x: 1.6,  y: -0.5, yaw: 0.0}
+timeout: 120
+obstacles:
+  - {id: wall, shape: box, x: -1.3, y: 0.0, w: 0.2, h: 5.4}
